@@ -53,9 +53,4 @@ $menuItems = $stmt->fetchAll();
     <?php endforeach; ?>
   <?php endif; ?>
 </body>
-<<<<<<< HEAD
-
 </html>
-=======
-</html>
->>>>>>> c48e5eb264948680542baba206409c81f28c49f4
